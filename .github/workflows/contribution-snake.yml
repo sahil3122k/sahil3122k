@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/contribution-snake.yml'
+      - 'scripts/profile_stats.py'
 
 permissions:
   contents: write
@@ -21,6 +22,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Check out profile analytics script
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
       - name: Generate SVG animations from GitHub contributions
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
@@ -30,6 +35,11 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=%236366f1&color_dots=%23ebedf0,%23bae6fd,%237dd3fc,%230ea5e9,%230369a1
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23c084fc&color_dots=%23161b22,%231c3b50,%230e7490,%2306b6d4,%2367e8f9
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate public activity and language cards
+        run: python3 scripts/profile_stats.py
+        env:
+          PROFILE_USER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Publish generated assets
         uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
