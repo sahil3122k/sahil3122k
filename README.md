@@ -73,7 +73,7 @@ Data Structures & Algorithms · Object-Oriented Programming · DBMS · Operating
 
 <div align="center">
 
-<a href="https://github.com/sahil3122k?tab=overview"><img src="https://streak-stats.demolab.com?user=sahil3122k&amp;theme=tokyonight&amp;hide_border=true&amp;background=0B1122&amp;ring=22D3EE&amp;fire=A78BFA&amp;currStreakLabel=67E8F9&amp;sideLabels=C4B5FD&amp;dates=94A3B8" alt="Current streak, longest streak and total contributions" width="100%"/></a>
+<a href="https://github.com/sahil3122k?tab=overview"><img src="https://streak-stats.demolab.com?user=sahil3122k&amp;timezone=Asia%2FKolkata&amp;theme=tokyonight&amp;hide_border=true&amp;background=0B1122&amp;ring=22D3EE&amp;fire=A78BFA&amp;currStreakLabel=67E8F9&amp;sideLabels=C4B5FD&amp;dates=94A3B8" alt="Current streak, longest streak and total contributions" width="100%"/></a>
 
 <a href="https://github.com/sahil3122k?tab=repositories"><img src="https://raw.githubusercontent.com/sahil3122k/sahil3122k/output/profile-stats.svg" alt="GitHub public repositories, stars, indexed commits, pull requests and issues" width="48%"/></a>
 <a href="https://github.com/sahil3122k?tab=repositories"><img src="https://raw.githubusercontent.com/sahil3122k/sahil3122k/output/profile-languages.svg" alt="Most-used repository languages" width="48%"/></a>
